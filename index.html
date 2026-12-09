@@ -299,11 +299,12 @@ section{position:relative;min-height:100svh;scroll-snap-align:start;scroll-snap-
 .closing img{width:120px;margin:16px auto 0;mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 80%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 80%,transparent 100%)}
 
 /* ---------- route nav ---------- */
-.route{position:fixed;z-index:30;right:8px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:flex-end;gap:12px;opacity:0;pointer-events:none;transition:opacity .4s}
-.route.on{opacity:1;pointer-events:auto}
-.route button{position:relative;display:flex;align-items:center;gap:6px;border:0;background:none;padding:2px;cursor:pointer}
+.route{position:fixed;z-index:30;right:8px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:flex-end;gap:2px;opacity:0;pointer-events:none;transition:opacity .4s}
+.route.on{opacity:1;pointer-events:none}
+.route.on button{pointer-events:auto}
+.route button{position:relative;display:flex;align-items:center;border:0;background:none;padding:5px;cursor:pointer}
 .route button i{width:8px;height:8px;border-radius:50%;background:rgba(79,100,72,.3);transition:all .3s}
-.route button em{font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--sage);background:rgba(255,253,248,.92);padding:2px 7px;border-radius:999px;opacity:0;transform:translateX(6px);transition:all .3s;white-space:nowrap}
+.route button em{position:absolute;right:calc(100% + 2px);top:50%;margin-top:-10px;pointer-events:none;font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--sage);background:rgba(255,253,248,.92);padding:2px 7px;border-radius:999px;opacity:0;transform:translateX(6px);transition:all .3s;white-space:nowrap}
 .route button.cur i{background:var(--sage);transform:scale(1.4)}
 .route button.cur em{opacity:1;transform:none}
 .route.quiet button.cur em{opacity:0}
